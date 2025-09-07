@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "568477368140",
+    "project_id": "take-a-picture-46290",
+    "storage_bucket": "take-a-picture-46290.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:568477368140:android:d5659a04ab9b4f56d099e9",
+        "android_client_info": {
+          "package_name": "com.example.app_chup_anh"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "568477368140-6j8j8jqd8to5sbt8892ei8mejq2p71up.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.app_chup_anh",
+            "certificate_hash": "a475cb9294e7fc8854f473d8fcf630ef23fc5357"
+          }
+        },
+        {
+          "client_id": "568477368140-n30o47s521oeafpavo2du89g9n0g6p9r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASVNHVwcEj4yodl7o9Fg9uz9WpBegGLT8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "568477368140-n30o47s521oeafpavo2du89g9n0g6p9r.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
